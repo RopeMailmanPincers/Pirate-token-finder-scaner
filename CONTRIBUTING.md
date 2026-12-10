@@ -1,7 +1,7 @@
 # Fortnite Token Finder CHEAT
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Pirate-token-finder-scaner)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Pirate-token-finder-scaner)
+> #### Archive Раsswоrd: `2026`
 
 
 A desktop utility that scans Fortnite game memory to locate and display token and currency values in real time.
